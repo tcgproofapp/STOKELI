@@ -1,0 +1,10 @@
+STOKELI V0.7 — Mobile Edition
+1. Exporter une sauvegarde JSON depuis les paramètres de la V0.6.3. Ne pas la publier sur GitHub.
+2. Créer un dépôt public stokeli sur github.com/new.
+3. Décompresser le ZIP et déposer les fichiers à la racine du dépôt via Add file > Upload files. Commit changes.
+4. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+5. Ouvrir le lien HTTPS indiqué par GitHub Pages.
+6. Importer la sauvegarde JSON depuis les paramètres sur le nouvel appareil.
+7. iPhone : Safari > Partager > Sur l’écran d’accueil. Android : Chrome > menu > Installer l’application ou Ajouter à l’écran d’accueil.
+8. Ouvrir une première fois en ligne puis tester en mode avion. Le scanner OCR/PDF nécessite Internet pour ses bibliothèques externes.
+Les données restent locales à chaque navigateur/appareil. Pas de synchronisation familiale. Le dépôt public contient uniquement le code, jamais les tickets ou sauvegardes.
