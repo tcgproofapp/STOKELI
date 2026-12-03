@@ -1,0 +1,1 @@
+Exporter la sauvegarde JSON en privé. Remplacer index.html et sw.js à la racine du même dépôt GitHub. Ne pas modifier les autres fichiers. Attendre la publication puis fermer et rouvrir STOKELI en ligne. Vérifier V0.7.1 en pied de page. Tester caméra, refus, import et stocks. Ne pas effacer les données du navigateur.
